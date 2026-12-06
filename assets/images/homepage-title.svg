@@ -31,7 +31,7 @@
   </defs>
 
   <!-- Single text element with sketch filter — natural, not forced -->
-  <text class="t" x="210" y="36">Yixi's Homepage</text>
+  <text class="t" x="210" y="36">Yixi's homepage</text>
 
   <!-- Gentle wavy underline -->
   <path class="swash" d="M 72 50 Q 120 55, 170 48 Q 220 41, 260 50 Q 300 57, 340 48 Q 370 43, 388 50"/>
